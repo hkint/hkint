@@ -17,9 +17,9 @@ jobs:
       - uses: sarisia/actions-readme-feed@v1
         id: feed
         with:
-          url: 'https://note.okhk.net/feed.xml'
+          url: 'https://note.okhk.net/rss.xml'
           file: 'README.md'
-          timezone: 'Asia/Shanghai'
+          timezone: 'Asia/Singapore'
           retry_backoff: 20
           retry: 10
       
